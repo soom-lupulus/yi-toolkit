@@ -1,0 +1,57 @@
+{
+  "name": "@yyh/yi-toolkit",
+  "version": "0.1.0",
+  "description": "八字排盘计算工具库",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:docs": "typedoc --plugin typedoc-plugin-markdown --out docs src/index.ts",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "tyme4ts": ">=1.4.4"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "tyme4ts": "^1.4.4",
+    "typedoc": "^0.28.19",
+    "typedoc-plugin-markdown": "^4.12.0",
+    "typescript": "^5.8.2",
+    "vitest": "^4.1.9"
+  },
+  "keywords": [
+    "bazi",
+    "八字",
+    "排盘",
+    "四柱",
+    "命理",
+    "tyme4ts"
+  ],
+  "license": "MIT",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
